@@ -3,9 +3,9 @@
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0HTTP/1.1 200 OK
-100   139  100   139    0     0    997      0 --:--:-- --:--:-- --:--:--  1014
+100   139  100   139    0     0   1201      0 --:--:-- --:--:-- --:--:--  1208
 Server: nginx/1.27.5
-Date: Mon, 16 Nov 2026 15:08:34 GMT
+Date: Tue, 24 Nov 2026 15:31:26 GMT
 Content-Type: text/html
 Content-Length: 139
 Connection: keep-alive
@@ -13,7 +13,7 @@ Connection: keep-alive
 <html><body><h1>200 OK - Secure Web Service</h1><p>HTTPS connection established successfully with valid PKI Certificate.</p></body></html>
 
 --- 2. Testing with OpenSSL s_client ---
-Connecting to 172.20.0.2
+Connecting to 172.20.0.3
 CONNECTED(00000003)
 depth=2 C=VN, ST=Ho Chi Minh, L=Ho Chi Minh City, O=UTH PKI Lab, OU=Security Department, CN=UTH Root CA
 verify return:1
@@ -81,31 +81,31 @@ Post-Handshake New Session Ticket arrived:
 SSL-Session:
     Protocol  : TLSv1.3
     Cipher    : TLS_AES_256_GCM_SHA384
-    Session-ID: E288BD20F1B6C0430A590F60CFAF27DFEAA416238105AF2982005C887879E38A
+    Session-ID: 384258910BFBDB6BF9286F0AB82FF8B24EA63AC11CE6C0B7F1FD243BC82D67C0
     Session-ID-ctx: 
-    Resumption PSK: C4AFF35D220B9E5DBA199F6868718B9C04F91FECDBEDE90FD6AE818920468AAB7C385B2732450D57C9C358F6669003CE
+    Resumption PSK: 5F3A76AEC30F842F179152B36E50F26705F22F6318E4D4DC3526E91F40BAFBA2D8A67BBF971E4E59B66921786FA7D045
     PSK identity: None
     PSK identity hint: None
     SRP username: None
     TLS session ticket lifetime hint: 300 (seconds)
     TLS session ticket:
-    0000 - 03 88 c3 f2 2d c4 f3 24-b8 e2 7e 3a 06 9c f4 64   ....-..$..~:...d
-    0010 - 11 84 78 5a 83 77 c4 59-de 87 29 e9 fc 92 53 83   ..xZ.w.Y..)...S.
-    0020 - 16 36 f9 6d e1 9c c9 ad-f5 c2 12 39 20 69 08 b2   .6.m.......9 i..
-    0030 - ff 3c ec 1c 15 ba 1e a4-70 40 fd d4 b7 05 76 ff   .<......p@....v.
-    0040 - 9c d7 94 5c 5b b8 43 e5-f6 6e c2 08 db f4 bb 73   ...\[.C..n.....s
-    0050 - 52 b5 3a 2a 8a 29 77 8f-02 f8 3e 1c 75 e2 27 f7   R.:*.)w...>.u.'.
-    0060 - 39 39 59 fc 1a f6 62 62-ab 91 bd 11 23 6c db a7   99Y...bb....#l..
-    0070 - 55 f6 93 78 fa d5 55 d2-0c 03 b5 cd 2f 95 f5 1b   U..x..U...../...
-    0080 - 6d fc 89 84 b7 92 fe b6-58 5c a6 a7 61 b5 15 c8   m.......X\..a...
-    0090 - df 4b 76 86 08 73 b3 f2-12 81 4b 3a c6 2c 6f ec   .Kv..s....K:.,o.
-    00a0 - a2 29 93 21 fc 36 b5 6e-34 59 a2 dd 1b d5 d0 76   .).!.6.n4Y.....v
-    00b0 - 69 be fe 01 81 71 ca c3-e2 66 a6 91 0c 8b 69 2a   i....q...f....i*
-    00c0 - 5e 57 58 9a d6 ba 23 2d-88 6f 70 52 7f 7f 42 18   ^WX...#-.opR..B.
-    00d0 - 03 e0 c2 54 3f 4b 2f 05-13 b8 c0 5e aa ee af e3   ...T?K/....^....
-    00e0 - 95 d8 15 96 76 b7 83 9c-57 76 14 ae 49 dd 0f 2d   ....v...Wv..I..-
+    0000 - 38 1c 2b 62 48 f7 e6 bd-eb 23 c5 9b a2 00 b1 fd   8.+bH....#......
+    0010 - fa b4 e3 c8 a0 b5 d8 3e-b7 4c f6 73 48 60 20 4f   .......>.L.sH` O
+    0020 - c2 7e ae 01 bb e7 eb 1b-aa 8a 52 1e 6d 72 ce 15   .~........R.mr..
+    0030 - e4 55 e1 09 44 18 0d af-c3 67 8d 88 17 48 c5 1e   .U..D....g...H..
+    0040 - 39 b7 06 6c cc 47 14 35-63 59 7f 50 9c 41 87 97   9..l.G.5cY.P.A..
+    0050 - d5 22 2d 83 c0 02 8a 0d-32 3f 9c ae 98 23 b4 2a   ."-.....2?...#.*
+    0060 - 4c 4d eb 3b f0 8a 84 12-d2 e8 13 c0 9b 18 73 d3   LM.;..........s.
+    0070 - a3 ff 45 de c7 71 34 94-89 0f 5b 91 e4 52 c7 76   ..E..q4...[..R.v
+    0080 - 99 c0 f4 12 30 6d 01 81-2f 83 af 88 2b e5 b4 9b   ....0m../...+...
+    0090 - 4c 70 47 cb e8 23 67 96-0e 31 8b 7c 80 70 1f 45   LpG..#g..1.|.p.E
+    00a0 - b6 22 10 20 79 ac 36 ba-e9 34 89 67 dd 0a c7 26   .". y.6..4.g...&
+    00b0 - 95 86 01 98 5f d2 ce d9-e9 e4 28 35 78 db 0c 4f   ...._.....(5x..O
+    00c0 - 08 80 b9 30 64 99 89 11-26 b2 89 a0 fb 0f 6f 08   ...0d...&.....o.
+    00d0 - 02 ee 4f 0b 8e e6 8f 85-59 a0 dd f7 e8 d7 d7 26   ..O.....Y......&
+    00e0 - 6d 2e da 27 15 2d e2 d2-51 69 b2 b2 21 b6 da f4   m..'.-..Qi..!...
 
-    Start Time: 1794841714
+    Start Time: 1795534286
     Timeout   : 7200 (sec)
     Verify return code: 0 (ok)
     Extended master secret: no
@@ -117,32 +117,32 @@ Post-Handshake New Session Ticket arrived:
 SSL-Session:
     Protocol  : TLSv1.3
     Cipher    : TLS_AES_256_GCM_SHA384
-    Session-ID: 119292A7A68132102960F7A299DCB5FACDBC0F97E08730C1028AE8FCB014A555
+    Session-ID: D300A93BF3CDA8C2C54445D748BC7F0FC1B9CD744528BC44155D49781CC648FB
     Session-ID-ctx: 
-    Resumption PSK: AD9B080DD878188A62FF48B494E2ECFA8E1C32312277187CC2E1614137D8950B7ADC0D96BF218A1EA169A21B3A8AB262
+    Resumption PSK: 61821BFCE18214DCDF24F3D51783B801C82702E30FD9AFF15FEC5A139A0F8BA3409566DABF08A0642059AC77BE0EF092
     PSK identity: None
     PSK identity hint: None
     SRP username: None
     TLS session ticket lifetime hint: 300 (seconds)
     TLS session ticket:
-    0000 - 03 88 c3 f2 2d c4 f3 24-b8 e2 7e 3a 06 9c f4 64   ....-..$..~:...d
-    0010 - 44 83 a8 8e 75 50 96 a6-72 9b 8e 81 3e d3 88 f8   D...uP..r...>...
-    0020 - b8 76 55 87 c7 22 81 83-97 8e 5c ab 5f 3f b5 c3   .vU.."....\._?..
-    0030 - bd e8 67 02 52 9f e1 ba-ba 18 b2 ed b2 94 50 ee   ..g.R.........P.
-    0040 - 6a 54 47 05 68 eb f7 e5-e6 a7 ba 67 b5 1f b4 fe   jTG.h......g....
-    0050 - 92 ba cf f1 c4 bd c7 ba-3e 94 39 13 1f 8b f0 0f   ........>.9.....
-    0060 - 81 e7 28 64 e1 c6 21 c0-e3 cd 5e eb 15 9a ed 70   ..(d..!...^....p
-    0070 - 6e 49 0a 00 54 b1 5f 2e-02 a4 35 42 14 df 40 25   nI..T._...5B..@%
-    0080 - 33 8f 0d e4 4c 5d d4 3c-19 4e 41 a2 d2 53 22 8d   3...L].<.NA..S".
-    0090 - 2c f0 60 66 2c 69 df b1-c5 c4 3d cc a6 ae d5 91   ,.`f,i....=.....
+    0000 - 38 1c 2b 62 48 f7 e6 bd-eb 23 c5 9b a2 00 b1 fd   8.+bH....#......
+    0010 - 4f c4 b6 db ca b8 66 ed-01 34 78 be 19 4a 6c bb   O.....f..4x..Jl.
+    0020 - a5 f0 33 06 96 25 ca f3-18 27 95 0b b2 4e eb 48   ..3..%...'...N.H
+    0030 - 5e eb 2b 31 73 ba 35 7b-47 9a 30 6f 52 c6 8e dd   ^.+1s.5{G.0oR...
+    0040 - 70 4f a4 cf aa 2d 54 90-aa 2b f7 db 65 f7 d0 f1   pO...-T..+..e...
+    0050 - 50 29 39 6b 2c 97 d5 41-88 6b a0 dd cd 9b d0 23   P)9k,..A.k.....#
+    0060 - d4 ce ad c0 a4 cb 14 86-9a fd b8 09 59 9a fc c8   ............Y...
+    0070 - 45 ac 59 f4 bb c7 02 4c-79 92 ec e2 f1 72 2e 0b   E.Y....Ly....r..
+    0080 - b7 ad 6a 31 56 7a 86 b1-e9 fe ff d4 be 2b 66 18   ..j1Vz.......+f.
+    0090 - 49 58 4f 62 0a 74 72 75-75 54 c2 e2 b2 e0 a8 b0   IXOb.truuT......
 DONE
-    00a0 - dc 33 6a 7e fc 4a 4f 31-33 d6 3f df 15 ae 38 7a   .3j~.JO13.?...8z
-    00b0 - c1 40 54 d3 66 3a d1 81-95 a3 be 3d 3b 86 17 d4   .@T.f:.....=;...
-    00c0 - cb 9b 52 d7 77 d8 06 58-84 d2 59 9f e8 07 c4 1f   ..R.w..X..Y.....
-    00d0 - 5a 92 df c0 a0 eb 30 6e-aa 71 ca 86 c5 2d 59 a3   Z.....0n.q...-Y.
-    00e0 - fc ba 36 52 1c b1 8a 4f-db 53 21 2e 02 0f a7 68   ..6R...O.S!....h
+    00a0 - 6c ca 42 01 0a b9 b0 07-b4 01 12 5b 29 34 52 2b   l.B........[)4R+
+    00b0 - 3f f7 62 e0 6e f7 0a 15-38 ea 6f f7 08 28 a5 ec   ?.b.n...8.o..(..
+    00c0 - 0c ce b8 b0 b8 3b 3c f1-9c 32 5c 14 8f 57 16 b7   .....;<..2\..W..
+    00d0 - 10 dd 0b fa d6 90 37 0e-97 44 b6 a0 b1 68 23 2a   ......7..D...h#*
+    00e0 - 29 13 5b b9 ec e9 d3 77-dc 57 a1 ee 54 95 51 01   ).[....w.W..T.Q.
 
-    Start Time: 1794841714
+    Start Time: 1795534286
     Timeout   : 7200 (sec)
     Verify return code: 0 (ok)
     Extended master secret: no

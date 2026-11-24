@@ -3,6 +3,10 @@ __pycache__/
 *.pyc
 ~$*.docx
 
+# Large PPTX with embedded 5-min MP4 video (>100MB GitHub limit)
+AN NINH MẠNG_NHÓM 14.pptx
+
+
 # Local IDE & Antigravity / AI assistant files (kept local, not on GitHub)
 .vscode/
 .agent/

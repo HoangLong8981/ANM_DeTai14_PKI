@@ -1,0 +1,10 @@
+Tên đề tài: Đề tài 14 – Xây dựng PKI thu nhỏ và quản lý vòng đời chứng thư số
+Nhóm thực hiện: Nhóm 14
+Mã lớp học phần: 012012303804
+
+Danh sách thành viên (MSSV - Họ và Tên SV - Lớp):
+1. 019206004121 - Lô Nguyễn Hoàng Long - 012012303804
+2. 082206001298 - Nguyễn Minh Hoàng - 012012303804
+3. 051206011533 - Phạm Văn Đạt - 012012303804
+
+Link GitHub: https://github.com/HoangLong8981/ANM_DeTai14_PKI

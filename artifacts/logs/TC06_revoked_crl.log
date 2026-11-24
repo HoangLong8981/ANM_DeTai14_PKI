@@ -1,6 +1,6 @@
 === TC06: Revoked Certificate Verification via CRL ===
 --- 1. Testing with OpenSSL s_client with CRL check ---
-Connecting to 172.20.0.2
+Connecting to 172.20.0.3
 CONNECTED(00000003)
 depth=0 C=VN, ST=Ho Chi Minh, L=Ho Chi Minh City, O=UTH PKI Lab, OU=Server, CN=revoked.lab.local
 verify error:num=23:certificate revoked
@@ -67,31 +67,31 @@ Post-Handshake New Session Ticket arrived:
 SSL-Session:
     Protocol  : TLSv1.3
     Cipher    : TLS_AES_256_GCM_SHA384
-    Session-ID: 630CBA4729099DD9E2C8794004AABAA447E8A62646E9D698CEB31B5EBC504C2B
+    Session-ID: CD323AED98BF09825CFAB688CB49870C343EBBE716550D1398BF00B2D42CCE5F
     Session-ID-ctx: 
-    Resumption PSK: B4A63F0B65280200F5B7121AEB42A70C766D02684C16CBE2514D705D2F2F8D853042C0A99F6214D1CFF091E45DA8E0B3
+    Resumption PSK: A714C5843D5F28399CDCDD416FB5884AA7FBFB06FC143D03082CE639D56DCFA4633CDD71862F714E22E9CBF564D5B29C
     PSK identity: None
     PSK identity hint: None
     SRP username: None
     TLS session ticket lifetime hint: 300 (seconds)
     TLS session ticket:
-    0000 - 03 88 c3 f2 2d c4 f3 24-b8 e2 7e 3a 06 9c f4 64   ....-..$..~:...d
-    0010 - 02 ae 97 d8 02 d1 dc 0d-86 f5 66 5e 7b 75 06 7a   ..........f^{u.z
-    0020 - b0 79 4a 13 27 65 49 be-8a 90 86 72 d5 65 7c 66   .yJ.'eI....r.e|f
-    0030 - 21 8b 8f 9e e9 23 59 56-46 f8 3d c0 9c 08 91 74   !....#YVF.=....t
-    0040 - 42 d4 3f 1b 76 09 2e 48-cf c6 57 a3 d8 4b 77 b2   B.?.v..H..W..Kw.
-    0050 - a0 60 0f 9b e6 4d 34 1d-b6 8d 91 82 cb a0 82 18   .`...M4.........
-    0060 - ee 13 1c ab ca 66 90 8d-78 d6 49 06 84 8d 16 a1   .....f..x.I.....
-    0070 - 11 5e 00 59 8b 1d e5 c0-b9 33 18 1e e3 d1 8f a9   .^.Y.....3......
-    0080 - c5 60 8f f8 9a 9f 87 19-9e 9d 80 01 25 6a a0 a8   .`..........%j..
-    0090 - a5 21 bb 5f e3 f9 05 20-a1 64 dd 22 c3 71 fb 6d   .!._... .d.".q.m
-    00a0 - 6e b2 d8 23 91 5e 9b 32-14 7a 47 54 6f fd 67 0b   n..#.^.2.zGTo.g.
-    00b0 - 8d a4 49 ab 1d df e7 7a-68 1f 03 85 36 14 94 97   ..I....zh...6...
-    00c0 - ad 76 da fc e4 57 ad f5-a0 29 cc e4 96 d2 a7 e9   .v...W...)......
-    00d0 - fc 50 b5 2e 3f 49 71 c2-14 4b d2 1f c3 91 f3 48   .P..?Iq..K.....H
-    00e0 - 5c 61 8a 70 31 93 50 a1-b1 43 97 7d a1 90 31 2b   \a.p1.P..C.}..1+
+    0000 - 38 1c 2b 62 48 f7 e6 bd-eb 23 c5 9b a2 00 b1 fd   8.+bH....#......
+    0010 - d7 06 cf 45 4c f2 eb c6-75 85 f7 89 50 7e a3 73   ...EL...u...P~.s
+    0020 - 12 ea b7 ab fa 0b d6 d3-75 4c aa ff 22 1d de 7f   ........uL.."...
+    0030 - 90 0f 3b 17 73 45 32 21-dd a0 d9 8c 61 38 ec ff   ..;.sE2!....a8..
+    0040 - e6 3d cd e9 41 d7 87 44-25 a5 9d b0 f4 97 79 ee   .=..A..D%.....y.
+    0050 - 08 52 a7 7a 01 83 29 2e-da c1 f4 98 20 03 0a 51   .R.z..)..... ..Q
+    0060 - e6 42 28 13 3d ca 65 d9-c6 dd a9 19 b5 f3 88 54   .B(.=.e........T
+    0070 - 01 82 a3 ce f4 2e 4e d8-c5 61 fb e3 bb 57 e1 0a   ......N..a...W..
+    0080 - 2b f2 aa 51 7f 3f ea 4d-89 3b fb 34 d5 36 b8 9c   +..Q.?.M.;.4.6..
+    0090 - 58 ac 32 db d9 17 66 3a-47 75 3f 6b 62 db 25 52   X.2...f:Gu?kb.%R
+    00a0 - f8 bb 04 1d 1e 6b ce ac-88 4b 94 f9 53 be e9 1d   .....k...K..S...
+    00b0 - c5 1f bd 8b da 73 6b 24-e9 f9 95 58 57 44 6d 0e   .....sk$...XWDm.
+    00c0 - dc db af 6f 61 bc a6 76-89 7d 16 ba 7c ad 99 0e   ...oa..v.}..|...
+    00d0 - 99 4d 8c c5 ed 2f 77 ff-b1 04 c5 86 b2 1d b6 44   .M.../w........D
+    00e0 - ff c2 e3 a8 f2 54 07 a5-45 7b 74 4f 98 6d 40 95   .....T..E{tO.m@.
 
-    Start Time: 1794841716
+    Start Time: 1795534287
     Timeout   : 7200 (sec)
     Verify return code: 23 (certificate revoked)
     Extended master secret: no
@@ -103,32 +103,32 @@ Post-Handshake New Session Ticket arrived:
 SSL-Session:
     Protocol  : TLSv1.3
     Cipher    : TLS_AES_256_GCM_SHA384
-    Session-ID: 784A088A90656596563FB3C28A828C39DF0B9C5362B0DEC9C08CE797BF79DC78
+    Session-ID: AF6CEE9662412C2D78A2AD4AF76530C2D8F639AFE99AAE93C8876F87AFC596DB
     Session-ID-ctx: 
-    Resumption PSK: 23C7BA16A54C15A815316E29DBB528921A99602990A89C170AB2E3EE6406BA41D99BC6EE4FF65765D2F9701ABE27490A
+    Resumption PSK: CF33D1556F3F07F1A30A0CA4047E0D62353982DE49DBDC8682A631EEE77316B8FAAEC67FF3A064D1A65BEE83C4F02AB1
     PSK identity: None
     PSK identity hint: None
     SRP username: None
     TLS session ticket lifetime hint: 300 (seconds)
     TLS session ticket:
-    0000 - 03 88 c3 f2 2d c4 f3 24-b8 e2 7e 3a 06 9c f4 64   ....-..$..~:...d
-    0010 - ec 83 50 5c e6 87 9b 16-1c d2 f0 ea 0f f9 34 fa   ..P\..........4.
-    0020 - d0 74 e0 48 93 f3 64 2d-75 76 4a da 09 00 8e 64   .t.H..d-uvJ....d
-    0030 - 2a ad ef 95 0b 75 23 87-74 3f c4 d2 89 20 a3 a1   *....u#.t?... ..
-    0040 - b1 8a 75 20 33 d6 b1 a6-6d 58 5f f9 b0 64 d6 98   ..u 3...mX_..d..
-    0050 - 1a 68 ee 31 c9 77 f3 b6-d4 44 6f b2 ca 9d 07 1d   .h.1.w...Do.....
-    0060 - f3 05 fd 9f c4 cf 79 01-33 32 e8 da 2b e0 ed 5b   ......y.32..+..[
-    0070 - a8 be d2 a6 ac ac 6b 87-7f fe 51 0c 78 39 be 6e   ......k...Q.x9.n
-    0080 - ba 7a 8f 06 4d cb b1 51-9c b8 7d 6f a3 74 b9 f2   .z..M..Q..}o.t..
-    0090 - 0b 37 e2 3a cd bb 21 51-b1 68 ee 05 6c b9 46 76   .7.:..!Q.h..l.Fv
+    0000 - 38 1c 2b 62 48 f7 e6 bd-eb 23 c5 9b a2 00 b1 fd   8.+bH....#......
+    0010 - 71 d7 c5 f2 10 88 3e 8b-f8 1b 2e d1 ca 99 8a ad   q.....>.........
+    0020 - 9e a9 5e af 3a 14 fe 71-ef 76 3f 5f b5 d8 b8 33   ..^.:..q.v?_...3
+    0030 - ce 96 c6 b8 4b 7e 34 c8-ad a3 72 d5 99 d7 6d 5e   ....K~4...r...m^
+    0040 - bd 92 07 59 59 4e 45 e1-c3 8c 30 99 83 ae d6 50   ...YYNE...0....P
+    0050 - b5 ce 9b 06 33 b3 77 3f-39 24 22 6f ba 19 b6 29   ....3.w?9$"o...)
+    0060 - 68 ea 07 1a fd eb a9 96-77 98 e9 64 7f c4 09 1e   h.......w..d....
+    0070 - 27 7b 8a 84 0a 7a 95 de-6e 4a 2a b3 e8 d6 41 d1   '{...z..nJ*...A.
+    0080 - 48 a0 3d ac 05 e9 99 61-45 f3 f0 b2 20 b5 e3 2c   H.=....aE... ..,
+    0090 - 15 08 1e 88 11 fd 79 ce-72 e0 c0 bb f0 24 ca ed   ......y.r....$..
 DONE
-    00a0 - 62 f1 2e 47 28 ce 88 6e-39 88 53 55 dd b0 5b f9   b..G(..n9.SU..[.
-    00b0 - 94 1a de 8b 0e 51 79 5f-d7 70 0b 04 e2 54 c8 09   .....Qy_.p...T..
-    00c0 - d1 7e 4b 38 a9 23 ae ed-30 df 9c 31 66 d8 1e 83   .~K8.#..0..1f...
-    00d0 - 0e e4 94 f6 67 fb 3c d6-69 48 75 cf 4d 4a a9 0c   ....g.<.iHu.MJ..
-    00e0 - 21 a2 d6 a3 c0 80 3b 6b-3e ae ff 62 3f 03 cd 9b   !.....;k>..b?...
+    00a0 - f2 bc f6 c6 e2 0a 41 9b-d0 62 8c f5 d9 52 f7 03   ......A..b...R..
+    00b0 - 7b 79 22 a7 58 40 a3 12-f6 42 bd a9 e9 fb a7 9b   {y".X@...B......
+    00c0 - e5 4c 32 b5 5c 49 a8 bf-50 e2 80 ff 89 54 fe 07   .L2.\I..P....T..
+    00d0 - 44 21 6f 84 e1 26 8a 04-c2 ac ef 51 03 64 12 a7   D!o..&.....Q.d..
+    00e0 - af 07 71 95 24 4b e9 b4-47 3f 35 8e 60 24 bc ec   ..q.$K..G?5.`$..
 
-    Start Time: 1794841716
+    Start Time: 1795534287
     Timeout   : 7200 (sec)
     Verify return code: 23 (certificate revoked)
     Extended master secret: no
